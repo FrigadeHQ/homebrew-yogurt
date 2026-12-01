@@ -26,10 +26,16 @@ cask "yogurt" do
 
     app_image "Yogurt-linux-x86_64.AppImage", target: "Yogurt.AppImage"
 
-    zap trash: "~/.config/Yogurt"
+    zap trash: [
+      "~/.cache/Yogurt",
+      "~/.config/Yogurt",
+      "~/.local/share/Yogurt",
+    ]
   end
 
   name "Yogurt"
   desc "Private, local meeting notes"
   homepage "https://yogurt.so/"
+
+  auto_updates true
 end
