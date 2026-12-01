@@ -30,6 +30,7 @@ cask "yogurt" do
       "~/.cache/Yogurt",
       "~/.config/Yogurt",
       "~/.local/share/Yogurt",
+      "~/.local/state/Yogurt",
     ]
   end
 
