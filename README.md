@@ -1,9 +1,13 @@
 # Homebrew tap for Yogurt
 
-[Yogurt](https://github.com/FrigadeHQ/yogurt) takes private meeting notes, entirely on your Mac.
+[Yogurt](https://github.com/FrigadeHQ/yogurt) is now in Homebrew itself, so this tap is no longer needed:
 
 ```sh
-brew install --cask frigadehq/yogurt/yogurt
+brew install yogurt
 ```
 
-Yogurt updates itself after that. Needs an Apple silicon Mac on macOS 14.4 or later.
+If you installed from this tap, `brew update` moves you to Homebrew's own cask. You can then remove the tap:
+
+```sh
+brew untap frigadehq/yogurt
+```
